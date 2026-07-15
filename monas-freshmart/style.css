@@ -1,0 +1,10 @@
+/*
+Theme Name: Mona's FreshMart
+Theme URI: https://example.com
+Author: Mogana Priya
+Author URI: https://example.com
+Description: Custom WordPress theme conversion of the Mona's FreshMart static site (Home, Login, Signup as page templates).
+Version: 1.0
+Text Domain: monas-freshmart
+*/
+/* Real styling lives inline inside each page template (page-home.php, page-login.php, page-signup.php). This file only exists because WordPress requires it to recognize the theme. */
